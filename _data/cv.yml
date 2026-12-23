@@ -34,6 +34,11 @@ cv:
           - "National Scholarship * 2"
 
     Publications:
+      - title: "**Xianjie Wu, Zhanghao Hu, Tianle Gu**, et al. CoMateEval: Benchmarking LLMs Across Team Roles in Dynamic Multi-Party Collaboration"
+        publisher: "Accepted by ICLR 2027"
+        url: "https://openreview.net/forum?id=QcCZA9gmq6&referrer=%5BAuthor%20Console%5D(%2Fgroup%3Fid%3DICLR.cc%2F2027%2FConference%2FAuthors%23your-submissions)"
+        summary: "We introduced CoMateEval and CoMateSim, a benchmark and simulator grounded in Belbin team role theory for evaluating LLMs across diverse team responsibilities in dynamic multi-party collaboration."
+
       - title: "**Tianle Gu**, Zeyang Zhou, Kexin Huang, et al. MLLMGuard: A Multi-dimensional Safety Evaluation Suite for Multimodal Large Language Models"
         publisher: "Accepted by NeurIPS 2024"
         url: "https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=wlW9_7QAAAAJ&citation_for_view=wlW9_7QAAAAJ:ZeXyd9-uunAC"
